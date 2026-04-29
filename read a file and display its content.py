@@ -1,0 +1,6 @@
+a=open("C:\\Users\\dell\\Downloads\\sudhan\\python\\read.txt","w")
+a.write("Hello world")
+a.close()
+b=open("C:\\Users\\dell\\Downloads\\sudhan\\python\\read.txt","r")
+c=b.read()
+print(c)
